@@ -1,0 +1,72 @@
+﻿> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors
+> Task :app:dataBindingMergeDependencyArtifactsDebug UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:dataBindingGenBaseClassesDebug UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:compileDebugKotlin UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:compileDebugJavaWithJavac FAILED
+gradle.bat : 
+At line:1 char:54
++ ... droid\Sdk"; & 
+"$env:LOCALAPPDATA\gradle-8.2\bin\gradle.bat" 
+assembleD ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandEr 
+   ror
+ 
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task 
+':app:compileDebugJavaWithJavac'.
+> Could not resolve all files for 
+configuration ':app:androidJdkImage'.
+   > Failed to transform 
+core-for-system-modules.jar to match 
+attributes 
+{artifactType=_internal_android_jdk_image, 
+org.gradle.libraryelements=jar, 
+org.gradle.usage=java-runtime}.
+      > Execution failed for 
+JdkImageTransform: C:\Users\BaoHuy\AppData\Loc
+al\Android\Sdk\platforms\android-34\core-for-s
+ystem-modules.jar.
+         > Error while executing process 
+C:\Program Files\Java\jdk-21\bin\jlink.exe 
+with arguments {--module-path C:\Users\BaoHuy\
+.gradle\caches\transforms-3\7671976d931f25ad75
+eae91712d744bd\transformed\output\temp\jmod 
+--add-modules java.base --output C:\Users\BaoH
+uy\.gradle\caches\transforms-3\7671976d931f25a
+d75eae91712d744bd\transformed\output\jdkImage 
+--disable-plugin system-modules}
+
+* Try:
+> Run with --stacktrace option to get the 
+stack trace.
+> Run with --info or --debug option to get 
+more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 8s
+19 actionable tasks: 2 executed, 17 up-to-date

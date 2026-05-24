@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Answer Revealer</string>
+    <string name="accessibility_description">Đọc nội dung màn hình để tìm đáp án từ các app quiz tiếng Anh</string>
+
+    <string name="title_welcome">🎯 Answer Revealer</string>
+    <string name="subtitle">Tìm đáp án tiếng Anh trên mọi app</string>
+
+    <string name="step1_title">① Bật Accessibility Service</string>
+    <string name="step1_desc">Cho phép app đọc nội dung màn hình</string>
+    <string name="btn_open_accessibility">Mở Accessibility Settings</string>
+
+    <string name="step2_title">② Cho phép hiển thị Overlay</string>
+    <string name="step2_desc">Cho phép hiển thị floating button lên trên app khác</string>
+    <string name="btn_open_overlay">Cho phép Overlay</string>
+
+    <string name="step3_title">③ Nhập Gemini API Key</string>
+    <string name="step3_desc">Để AI trả lời khi không tìm được đáp án ẩn (miễn phí)</string>
+    <string name="hint_api_key">Nhập Gemini API Key</string>
+    <string name="btn_save_key">Lưu Key</string>
+
+    <string name="btn_start">🚀 BẮT ĐẦU</string>
+    <string name="btn_stop">⏹ DỪNG</string>
+    <string name="btn_test">🧪 Test Ngay</string>
+
+    <string name="status_ready">✅ Sẵn sàng - Mở app quiz và nhấn nút tròn</string>
+    <string name="status_not_ready">⚠️ Cần bật đủ quyền</string>
+    <string name="status_scanning">🔍 Đang quét...</string>
+    <string name="status_found">✅ Tìm thấy %d đáp án</string>
+
+    <string name="overlay_scanning">Đang quét màn hình...</string>
+    <string name="overlay_analyzing">AI đang phân tích...</string>
+    <string name="overlay_no_answer">Không tìm thấy đáp án</string>
+
+    <string name="notification_channel">Answer Revealer Service</string>
+    <string name="notification_title">Answer Revealer đang chạy</string>
+    <string name="notification_text">Nhấn nút tròn trên màn hình để quét đáp án</string>
+
+    <string name="pref_api_key">gemini_api_key</string>
+    <string name="pref_auto_scan">auto_scan</string>
+</resources>
